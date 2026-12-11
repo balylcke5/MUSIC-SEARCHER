@@ -370,12 +370,10 @@ async function start() {
   let s;
   try {
     s = await navigator.mediaDevices.getDisplayMedia({
-      video: { displaySurface: 'browser' },
-      audio: { suppressLocalAudioPlayback: false, echoCancellation: false, noiseSuppression: false, autoGainControl: false },
-      selfBrowserSurface: 'exclude',
-      systemAudio: 'exclude',
-      monitorTypeSurfaces: 'exclude'
-    });
+  video: true,
+  audio: true
+  });
+
   } catch (e1) {
     try {
       s = await navigator.mediaDevices.getDisplayMedia({ video: true, audio: true });
