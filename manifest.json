@@ -1,18 +1,20 @@
 {
   "manifest_version": 3,
-  "name": "Music Searcher — распознавание музыки",
+  "name": "Music Searcher",
   "version": "3.1",
-  "description": "Сканер аудио-отпечатков / audio fingerprint scanner: узнаёт музыку из любой вкладки и открывает трек в Яндекс Музыке, Spotify, Apple Music и Deezer. RU / EN interface.",
+  "description": "Audio fingerprint scanner: identifies music from any tab and opens the track in Yandex Music, Spotify, Apple Music or Deezer",
   "permissions": ["storage", "tabs"],
   "host_permissions": ["https://api.audd.io/*"],
-  "action": { "default_title": "Music Searcher" },
-  "background": { "service_worker": "background.js" },
+  "action": {
+    "default_title": "Music Searcher"
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
   "commands": {
-    "_execute_action": { "suggested_key": { "default": "Ctrl+Shift+M" } }
-  "browser_specific_settings": {
-    "gecko": {
-      "id": "music-searcher@balylcke5",
-      "strict_min_version": "128.0"
+    "_execute_action": {
+      "suggested_key": {
+        "default": "Ctrl+Shift+M"
       }
     }
   }
